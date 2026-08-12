@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>XII.2 Teknik | SMAN 10 Depok</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+        :root {
+            --dark: #34483c;
+            --green: #718575;
+            --light-green: #a9b8a7;
+            --pale-green: #dce4d9;
+            --cream: #f5f0e6;
+            --white: #fffdf8;
+            --text: #344139;
+            --muted: #758078;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+            background:
+                linear-gradient(
+                    135deg,
+                    #f8f4ea 0%,
+                    #eef2e9 45%,
+                    #dce7dc 100%
+                );
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        nav {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 1150px;
+            z-index: 1000;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 16px 25px;
+
+            background: rgba(255, 253, 248, 0.82);
+            backdrop-filter: blur(20px);
+
+            border: 1px solid rgba(255,255,255,0.8);
+            border-radius: 50px;
+
+            box-shadow: 0 10px 35px rgba(52,72,60,0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            font-weight: bold;
+            color: var(--dark);
+        }
+
+        .logo span {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: var(--green);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 7px;
+        }
+
+        .nav-links a {
+            padding: 8px 14px;
+            border-radius: 30px;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background: var(--dark);
+            color: white;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 100vh;
+            max-width: 1200px;
+            width: 90%;
+            margin: auto;
+
+            display: grid;
+            grid-template
